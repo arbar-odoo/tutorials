@@ -11,12 +11,14 @@
         <field name="arch" type="xml">
             <list string="Properties">
                 <field name="name" string="Title"/>
+                <field name="property_type_id"/>
                 <field name="postcode"/>
                 <field name="bedrooms"/>
                 <field name="living_area" string="Living Area (sqm)"/>
                 <field name="expected_price"/>
                 <field name="selling_price"/>
                 <field name="date_availability" string="Available From"/>
+                <field name="tag_ids" widget="many2many_tags"/>
             </list>
         </field>
     </record>
@@ -29,6 +31,8 @@
                 <sheet>
                     <group>
                         <field name="name" class="oe_title"/>
+                        <field name="property_type_id"/>
+                        <field name="tag_ids" widget="many2many_tags"/>
                     </group>
                     <group>
                         <group>
@@ -53,8 +57,13 @@
                                 <field name="garden_orientation"/>
                             </group>
                         </page>
+                        <page string="Offers">
+                            <field name="offer_ids"/>
+                        </page>
                         <page string="Other Info">
                             <group>
+                                <field name="user_id"/>
+                                <field name="partner_id"/>
                                 <field name="state"/>
                                 <field name="active"/>
                             </group>
@@ -71,6 +80,7 @@
         <field name="arch" type="xml">
             <search string="Search Properties">
                 <field name="name" string="Title"/>
+                <field name="property_type_id"/>
                 <field name="postcode"/>
                 <field name="expected_price"/>
                 <field name="bedrooms"/>
