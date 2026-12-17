@@ -3,3 +3,4 @@ access_estate_property_user,access.estate.property.user,estate.property,base.gro
 access_estate_property_type_user,access.estate.property.type.user,estate.property.type,base.group_user,crud,
 access_estate_property_tag_user,access.estate.property.tag.user,estate.property.tag,base.group_user,crud,
 access_estate_property_offer_user,access.estate.property.offer.user,estate.property.offer,base.group_user,crud,
+
