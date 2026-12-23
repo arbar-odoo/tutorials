@@ -59,6 +59,9 @@ class EstatePropertyOffer(models.Model):
     @api.model_create_multi
     def create(self, vals_list):
         offers = super().create(vals_list)
+        if any(offer.property_id.state == "sold" for offer in offers):
+            # Raising an error cancels the creation
+            raise UserError("You cannot create an offer for a sold property.")
         offers.mapped("property_id")._sync_offer_state()
         return offers
 
