@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Reusable offers table -->
+    <template id="report_property_offers_table">
+        <table t-if="property.offer_ids" class="table">
+            <thead>
+                <tr>
+                    <th>Price</th>
+                    <th>Partner</th>
+                    <th>Validity (days)</th>
+                    <th>Deadline</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr t-foreach="property.offer_ids" t-as="offer">
+                    <td><span t-field="offer.price"/></td>
+                    <td><span t-field="offer.partner_id"/></td>
+                    <td><span t-field="offer.validity"/></td>
+                    <td><span t-field="offer.date_deadline"/></td>
+                    <td><span t-field="offer.status"/></td>
+                </tr>
+            </tbody>
+        </table>
+        <p t-else=""><em>There are no offers yet.</em></p>
+    </template>
+
+    <!-- Report on properties -->
+    <template id="report_property_offers">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="property">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2><span t-field="property.name"/></h2>
+                        <div><strong>Salesperson: </strong><span t-field="property.user_id"/></div>
+                        <div><strong>Expected Price: </strong><span t-field="property.expected_price"/></div>
+                        <div><strong>Status: </strong><span t-field="property.state"/></div>
+                        <div id="property_offers">
+                            <t t-call="estate.report_property_offers_table"/>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+    <!-- Report on a salesperson's properties -->
+    <template id="report_user_properties">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="user">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2><span t-field="user.name"/></h2>
+                        <t t-foreach="user.property_ids" t-as="property">
+                            <h4><span t-field="property.name"/></h4>
+                            <div><strong>Expected Price: </strong><span t-field="property.expected_price"/></div>
+                            <div><strong>Status: </strong><span t-field="property.state"/></div>
+                            <t t-call="estate.report_property_offers_table"/>
+                        </t>
+                        <p t-if="not user.property_ids">No properties yet.</p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

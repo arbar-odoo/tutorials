@@ -22,11 +22,9 @@ class TestEstateProperty(TransactionCase):
         })
 
     def test_cannot_sell_without_accepted_offer(self):
-        # No offer at all
         with self.assertRaises(UserError):
             self.property.action_sold()
 
-        # An offer that is not accepted
         self._create_offer()
         with self.assertRaises(UserError):
             self.property.action_sold()
