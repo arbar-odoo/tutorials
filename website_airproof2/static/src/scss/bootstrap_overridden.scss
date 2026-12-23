@@ -1,0 +1,25 @@
+// Headings
+$h1-font-size: 3.125rem !default;
+$h2-font-size: 2.5rem !default;
+$h3-font-size: 2rem !default;
+$h4-font-size: 1.75rem !default;
+$h5-font-size: 1.5rem !default;
+$h6-font-size: 1.25rem !default;
+
+// Display 1 is 6.25rem, the others keep Bootstrap's sizes
+$display-font-sizes: (
+    1: 6.25rem,
+    2: 4.5rem,
+    3: 4rem,
+    4: 3.5rem,
+    5: 3rem,
+    6: 2.5rem,
+) !default;
+
+// Inputs
+$input-border-radius: 0.625rem !default;
+$input-border-color: #000000 !default;
+$input-border-width: 1px !default;
+
+// Large buttons
+$btn-border-radius-lg: 0px 10px 10px 10px !default;

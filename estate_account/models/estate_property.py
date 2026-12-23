@@ -9,7 +9,6 @@ class EstateProperty(models.Model):
     _inherit = "estate.property"
 
     def action_sold(self):
-        # Must come first: the invoice below skips the security checks
         self.check_access("write")
 
         print(" reached ".center(100, "="))

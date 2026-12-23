@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Header: disable Call-to-action -->
+    <record id="website.header_call_to_action" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Shop page: disable wishlist button -->
+    <record id="website_sale.add_to_wishlist" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Product page: enable wishlist button -->
+    <record id="website_sale.product_add_to_wishlist" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+
+    <!-- Shop page: categories on the left only -->
+    <record id="website_sale.products_categories" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+    <record id="website_sale.products_categories_top" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+</odoo>
