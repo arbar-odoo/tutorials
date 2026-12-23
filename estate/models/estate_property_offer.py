@@ -60,7 +60,6 @@ class EstatePropertyOffer(models.Model):
     def create(self, vals_list):
         offers = super().create(vals_list)
         if any(offer.property_id.state == "sold" for offer in offers):
-            # Raising an error cancels the creation
             raise UserError("You cannot create an offer for a sold property.")
         offers.mapped("property_id")._sync_offer_state()
         return offers
@@ -68,7 +67,6 @@ class EstatePropertyOffer(models.Model):
     @api.ondelete(at_uninstall=False)
     def _ondelete_update_property(self):
         for prop in self.property_id:
-            # The offers still exist at this point, so exclude them
             remaining = prop.offer_ids - self
             deleted = prop.offer_ids & self
             still_accepted = "accepted" in remaining.mapped("status")
