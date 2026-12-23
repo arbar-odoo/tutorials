@@ -9,6 +9,11 @@ class EstateProperty(models.Model):
     _inherit = "estate.property"
 
     def action_sold(self):
+        # Must come first: the invoice below skips the security checks
+        self.check_access("write")
+
+        print(" reached ".center(100, "="))
+
         account_move_vals = []
         for prop in self:
             _logger.info(
@@ -32,5 +37,5 @@ class EstateProperty(models.Model):
                     }),
                 ],
             })
-        self.env["account.move"].create(account_move_vals)
+        self.env["account.move"].sudo().create(account_move_vals)
         return super().action_sold()
