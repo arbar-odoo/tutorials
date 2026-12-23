@@ -1,0 +1,7 @@
+id,name,model_id,group_id/id,operation,domain
+access_estate_property_user,access.estate.property.user,x_estate.property,base.group_user,crud,
+access_estate_property_type_user,access.estate.property.type.user,x_estate.property.type,base.group_user,crud,
+access_estate_property_tag_user,access.estate.property.tag.user,x_estate.property.tag,base.group_user,crud,
+access_estate_property_offer_user,access.estate.property.offer.user,x_estate.property.offer,base.group_user,crud,
+access_estate_property_public_read,access.estate.property.public.read,x_estate.property,base.group_public,r,"[('x_api_published', '=', True)]"
+access_estate_property_public_write,access.estate.property.public.write,x_estate.property,base.group_public,u,"[('id', '<', 0)]"

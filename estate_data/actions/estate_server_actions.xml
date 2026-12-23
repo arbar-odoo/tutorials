@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_accept_offer" model="ir.actions.server">
+        <field name="name">Accept Offer</field>
+        <field name="model_id" ref="estate_data.model_real_estate_property_offer"/>
+        <field name="state">code</field>
+        <field name="code"><![CDATA[
+for offer in records:
+    other_offers = offer.x_property_id.x_offer_ids.filtered(lambda o: o.id != offer.id)
+    other_offers.write({'x_status': 'refused'})
+    offer.write({'x_status': 'accepted'})
+    offer.x_property_id.write({
+        'x_selling_price': offer.x_price,
+        'x_partner_id': offer.x_partner_id.id,
+    })
+        ]]></field>
+    </record>
+
+    <record id="server_action_estate_list" model="ir.actions.server">
+        <field name="name">Estate JSON API</field>
+        <field name="model_id" ref="estate_data.model_real_estate_property"/>
+        <field name="website_published">True</field>
+        <field name="website_path">estate</field>
+        <field name="state">code</field>
+        <field name="code"><![CDATA[
+result = []
+for prop in request.env['x_estate.property'].search([('x_api_published', '=', True)]):
+    result.append({
+        'id': prop.id,
+        'name': prop.x_name,
+        'property_type': prop.x_property_type_id.sudo().x_name,
+        'postcode': prop.x_postcode or None,
+        'bedrooms': prop.x_bedrooms,
+        'living_area': prop.x_living_area,
+        'expected_price': prop.x_expected_price,
+    })
+response = request.make_json_response(result)
+        ]]></field>
+    </record>
+</odoo>
