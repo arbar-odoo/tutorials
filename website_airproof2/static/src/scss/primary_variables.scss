@@ -2,6 +2,7 @@
 $o-website-values-palettes: (
     (
         'color-palettes-name': 'airproof2',
+        'btn-secondary-outline': true,
 
         // Fonts
         'headings-font': 'Space Grotesk',
@@ -10,8 +11,8 @@ $o-website-values-palettes: (
         'buttons-font': 'Lato',
 
         // Header and footer
-        'header-template': 'default',
-        'footer-template': 'default',
+        'header-template': 'airproof2',
+        'header-font-size': 0.875rem,
     ),
 );
 
@@ -34,6 +35,7 @@ $o-color-palettes: map-merge($o-color-palettes, (
         'o-color-3': #BBE1FA,
         'o-color-4': #FFFFFF,
         'o-color-5': #000000,
+        'o-cc1-btn-secondary': 'o-color-5',
         'o-cc2-h2': 'o-color-4',
         'o-cc2-btn-primary': 'o-color-4',
     ),

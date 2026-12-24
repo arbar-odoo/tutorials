@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="website.MegaMenuOption" t-inherit-mode="extension">
+        <xpath expr="//BuilderSelect" position="inside">
+            <BuilderSelectItem title="'Airproof2'"
+                actionParam="{
+                    view: 'website_airproof2.s_mega_menu_airproof2',
+                    templateClass: 's_mega_menu_airproof2',
+                }">
+                <Image class="'w-75 m-auto'" src="'/website_airproof2/static/src/img/wbuilder/template-header-opt.svg'"/>
+            </BuilderSelectItem>
+        </xpath>
+    </t>
+
+    <t t-name="website_airproof2.BubbleOption">
+        <BuilderRow label="'Bubble Shadow'">
+            <BuilderButtonGroup>
+                <BuilderButton classAction="'x_bubble1'">Blue</BuilderButton>
+                <BuilderButton classAction="'x_bubble2'">Green</BuilderButton>
+            </BuilderButtonGroup>
+        </BuilderRow>
+        <BuilderRow label="'Bubble Spacing'">
+            <BuilderSelect>
+                <BuilderSelectItem classAction="'mb-1'">XS</BuilderSelectItem>
+                <BuilderSelectItem classAction="'mb-2'">S</BuilderSelectItem>
+                <BuilderSelectItem classAction="'mb-3'">M</BuilderSelectItem>
+                <BuilderSelectItem classAction="'mb-4'">L</BuilderSelectItem>
+                <BuilderSelectItem classAction="'mb-5'">XL</BuilderSelectItem>
+            </BuilderSelect>
+        </BuilderRow>
+    </t>
+
+    <t t-inherit="website.BuilderOptions" t-inherit-mode="extension">
+        <xpath expr="//t[@id='snippet_specific_options']" position="after">
+            <airproof2_bubble_option selector=".x_bubble_item"/>
+        </xpath>
+    </t>
+</templates>

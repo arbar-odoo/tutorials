@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="dynamic_filter_template_product_product_airproof2" name="Airproof2 Products">
+        <t t-foreach="records" t-as="data" data-number-of-elements="4" data-number-of-elements-sm="1">
+            <t t-set="record" t-value="data['_record']"/>
+            <div class="o_carousel_product_card card h-100 w-100">
+                <a t-att-href="record.website_url">
+                    <img class="card-img-top" t-att-src="data['image_512']" t-att-alt="record.display_name"/>
+                </a>
+                <div class="card-body">
+                    <a t-att-href="record.website_url" class="text-decoration-none text-dark h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="h6 card-title" t-out="record.display_name"/>
+                            <t t-call="website_sale.price_dynamic_filter_template_product_product"/>
+                        </div>
+                        <span class="small pt-3">Discover more
+                            <img src="/web/image/website_airproof2.img_arrow_small" alt="" class="ms-2"/>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>

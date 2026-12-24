@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="snippets" inherit_id="website.snippets" name="Airproof2 Snippets">
+        <xpath expr="//snippets[@id='snippet_groups']/*[1]" position="before">
+            <t snippet-group="airproof2" t-snippet="website.s_snippet_group" string="Airproof2"
+                t-thumbnail="/website_airproof2/static/src/img/wbuilder/s-airproof-snippet.svg"/>
+        </xpath>
+        <xpath expr="//snippets[@id='snippet_structure']/*[1]" position="before">
+            <t t-snippet="website_airproof2.s_airproof2_carousel" string="Airproof2 Slider" group="airproof2">
+                <keywords>carousel, slider, drone</keywords>
+            </t>
+        </xpath>
+    </template>
+</odoo>

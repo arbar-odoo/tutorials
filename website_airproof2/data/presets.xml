@@ -22,4 +22,10 @@
     <record id="website_sale.products_categories_top" model="ir.ui.view">
         <field name="active" eval="False"/>
     </record>
+    <record id="website.template_header_default" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website.footer_custom" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
 </odoo>

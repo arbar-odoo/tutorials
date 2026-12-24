@@ -9,6 +9,7 @@
         <field name="is_published" eval="True"/>
         <field name="key">website_airproof2.page_home</field>
         <field name="url">/</field>
+        <field name="header_overlay" eval="True"/>
         <field name="type">qweb</field>
         <field name="website_id" eval="1"/>
         <field name="arch" type="xml">
@@ -16,6 +17,7 @@
                 <t t-call="website.layout">
                     <t t-set="additional_title">One step beyond the horizon | Airproof2</t>
                     <div id="wrap" class="oe_structure">
+                        <t t-snippet-call="website_airproof2.s_airproof2_carousel"/>
 
                         <section class="s_color_blocks_2 o_not_editable pt32 pb32" data-snippet="s_color_blocks_2" data-name="Big Boxes">
                             <div class="container">
@@ -72,6 +74,17 @@
                                 </div>
                             </div>
                         </section>
+<section class="s_dynamic_snippet_products s_dynamic s_product_product_airproof2 o_cc o_cc5 pt48 pb48"
+    data-snippet="s_dynamic_snippet_products" data-name="Products"
+    data-product-category-id="all" data-number-of-records="16"
+    data-number-of-elements="4" data-number-of-elements-sm="1" data-carousel-interval="5000"
+    data-template-key="website_airproof2.dynamic_filter_template_product_product_airproof2"
+    t-att-data-filter-id="request.env.ref('website_sale.dynamic_filter_newest_arrivals').id">
+    <div class="container">
+        <h2>Our latest products</h2>
+        <div class="dynamic_snippet_template"/>
+    </div>
+</section>
                     </div>
                 </t>
             </t>

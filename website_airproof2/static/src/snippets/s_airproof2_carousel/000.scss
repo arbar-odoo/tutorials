@@ -1,0 +1,40 @@
+#wrapwrap .s_airproof2_carousel {
+    .x_carousel_title {
+        font-size: 6.25rem;
+        @include media-breakpoint-down(lg) { font-size: 4rem; }
+        @include media-breakpoint-down(sm) { font-size: 2.5rem; }
+    }
+
+    // Waterproof sticker at the top right of the title
+    .x_sticker {
+        @include o-position-absolute($top: 0, $right: 0);
+        @include media-breakpoint-down(sm) { width: 120px; }
+    }
+
+    // Bubbles over the bottom right of the drone
+    .x_bubble {
+        left: 0;
+        right: 0;
+        bottom: 5%;
+        margin: 0;
+    }
+    .x_bubble1 {
+        border: 3px solid o-color('o-color-3');
+        border-radius: 20px 20px 20px 0;
+        box-shadow: 0 4px 60px o-color('o-color-3');
+    }
+    .x_bubble2 {
+        border: 3px solid o-color('o-color-1');
+        border-radius: 0 20px 20px 20px;
+        box-shadow: 0 4px 60px o-color('o-color-1');
+    }
+
+    // Square indicators
+    .carousel-indicators button {
+        width: 1rem;
+        height: 1rem;
+        margin: 0 5px;
+        border: 0;
+        background-color: o-color('o-color-3');
+    }
+}

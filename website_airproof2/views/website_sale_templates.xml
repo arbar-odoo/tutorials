@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Custom cart icon -->
+    <template id="header_cart_link" inherit_id="website_sale.header_cart_link" name="Airproof2 Cart Icon">
+        <xpath expr="//i" position="replace">
+            <img t-if="_icon" src="/web/image/website_airproof2.img_shopping" alt="Cart"/>
+        </xpath>
+    </template>
+</odoo>
