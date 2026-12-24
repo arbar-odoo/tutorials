@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="base.default_website" model="website">
+        <field name="name">Airproof2</field>
+        <field name="logo" type="bytes" file="website_airproof2/static/src/img/content/branding/airproof-logo.svg"/>
+        <field name="favicon" type="bytes" file="website_airproof2/static/description/airproof-favicon.png"/>
+    </record>
+</odoo>
