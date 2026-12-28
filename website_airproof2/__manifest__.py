@@ -17,6 +17,7 @@
         'views/snippets/s_airproof2_carousel.xml',
         'views/snippets/snippets.xml',
         'views/snippets/s_dynamic_products.xml',
+        'data/shapes.xml',
         'data/pages/home.xml',
         'data/pages/contact.xml',
     ],

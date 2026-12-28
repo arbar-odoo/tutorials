@@ -150,4 +150,10 @@
         <field name="res_model">ir.ui.view</field>
         <field name="public" eval="True"/>
     </record>
+    <record id="img_drone_flying" model="ir.attachment">
+        <field name="name">img_drone_flying</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/drone-flying.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
 </odoo>
