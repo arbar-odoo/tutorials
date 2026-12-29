@@ -78,6 +78,7 @@
                                 <field name="user_id"/>
                                 <field name="partner_id"/>
                                 <field name="active"/>
+                                <field name="company_id"/>
                             </group>
                         </page>
                     </notebook>

@@ -54,6 +54,12 @@ class EstateProperty(models.Model):
         string="Salesperson",
         default=lambda self: self.env.user,
     )
+
+    company_id = fields.Many2one(
+        "res.company",
+        required=True,
+        default=lambda self: self.env.company,
+    )
     best_price = fields.Float(compute="_compute_best_price")
 
     _expected_price_positive = models.Constraint(
