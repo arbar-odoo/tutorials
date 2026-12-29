@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="base.default_website" model="website">
+        <field name="name">Airproof2</field>
+        <field name="logo" type="bytes" file="website_airproof2/static/src/img/content/branding/airproof-logo.svg"/>
+        <field name="favicon" type="bytes" file="website_airproof2/static/description/airproof-favicon.png"/>
+        <!-- Shop: 3 products per row, card style -->
+        <field name="shop_ppr" eval="3"/>
+        <field name="shop_opt_products_design_classes">o_wsale_products_opt_layout_catalog o_wsale_products_opt_design_cards o_wsale_products_opt_name_color_regular o_wsale_products_opt_rounded_2 o_wsale_products_opt_thumb_cover o_wsale_products_opt_img_secondary_show o_wsale_products_opt_img_hover_zoom_out_light o_wsale_products_opt_cc1</field>
+        <field name="show_category_title" eval="True"/>
+    </record>
+</odoo>

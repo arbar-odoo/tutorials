@@ -13,12 +13,11 @@
         <field name="website_id" eval="1"/>
         <field name="type">qweb</field>
         <field name="arch" type="xml">
-            <t name="Contact us" t-name="website_airproff2.page_contact">
+            <t name="Contact us" t-name="website_airproof2.page_contact">
                 <t t-call="website.layout">
                     <!-- Title -->
                     <t t-set="additional_title">Contact us</t>
                     <!-- Content -->
-                    <t t-set="logged_partner" t-value="request.env['website.visitor']._get_visitor_from_request().partner_id"/>
                     <t t-set="contactus_form_values" t-value="{
                         'email_to': res_company.email,
                         'name': request.params.get('name', ''),
@@ -30,7 +29,7 @@
                     <span class="hidden" data-for="contactus_form" t-att-data-values="contactus_form_values"/>
                     <div id="wrap" class="oe_structure">
                         <!-- Cover -->
-                        <section class="s_title o_cc o_cc3 o_colored_level s_parallax_no_overflow_hidden oe_img_bg o_bg_img_center pt88 pb88" data-vcss="001" data-snippet="s_title" data-name="Title" style="background-image: url('/web/image/website_airproff2.img_topview');">
+                        <section class="s_title o_cc o_cc3 o_colored_level s_parallax_no_overflow_hidden oe_img_bg o_bg_img_center pt88 pb88" data-vcss="001" data-snippet="s_title" data-name="Title" style="background-image: url('/web/image/website_airproof2.img_topview');">
                             <div class="o_we_bg_filter bg-black-50"/>
                             <div class="container s_allow_columns">
                                 <h1 class="text-center">Contact us</h1>
@@ -59,13 +58,13 @@
                                                                 <span class="s_website_form_label_content">Email address</span>
                                                                 <span class="s_website_form_mark"> *</span>
                                                             </label>
-                                                            <input type="email" class="form-control s_website_form_input" name="email_form" required="true" id="offv2x61n3j4" data-fill-with="email"/>
+                                                            <input type="email" class="form-control s_website_form_input" name="email_from" required="true" id="offv2x61n3j4" data-fill-with="email"/>
                                                         </div>
                                                         <div class="s_website_form_field mb-3 col-12 col-lg-6" data-type="char" data-name="Field">
                                                             <label class="s_website_form_label" style="width: 200px" for="o0hwzfnz3t9vl">
                                                                 <span class="s_website_form_label_content">Company name</span>
                                                             </label>
-                                                            <input type="text" class="form-control s_website_form_input" name="Company name" placeholder="Airproof2 Ltd" id="o0hwzfnz3t9vl" data-fill-with="commercial_company_name"/>
+                                                            <input type="text" class="form-control s_website_form_input" name="Company name" placeholder="Airproof Ltd" id="o0hwzfnz3t9vl" data-fill-with="commercial_company_name"/>
                                                         </div>
                                                         <div class="s_website_form_field mb-3 col-12 col-lg-6 s_website_form_custom s_website_form_required s_website_form_field_hidden_if d-none" data-type="char" data-name="Field" data-visibility-dependency="Company name" data-visibility-comparator="set">
                                                             <label class="s_website_form_label" style="width: 200px" for="ok5sd9xehcul">
@@ -87,7 +86,7 @@
                                                                     <span class="s_website_form_label_content"/>
                                                                 </label>
                                                                 <div class="col-sm">
-                                                                    <input type="hidden" class="form-control s_website_form_input" name="email_to" value="info@yourcompany.example.com"/>
+                                                                    <input type="hidden" class="form-control s_website_form_input" name="email_to" value="contact@airproof.com"/>
                                                                     <div class="s_website_form_field_description small form-text text-muted">
                                                                         Separate email addresses with a comma.
                                                                     </div>
@@ -106,7 +105,7 @@
                                                     <div class="oe_structure">
                                                         <section class="s_text_block pt64 pb64 o_colored_level o_cc o_cc2" data-snippet="s_text_block">
                                                             <div class="container text-center">
-                                                                <img class="pb-4" src="/web/image/website_airproff2.img_check" alt="Check icon"/>
+                                                                <img class="pb-4" src="/web/image/website_airproof2.img_check" alt="Check icon"/>
                                                                 <h2 class="fw-bold">Thank you for your message</h2>
                                                                 <p class="lead fw-bold">
                                                                     Our team will message you back as soon as possible.<br/>
@@ -122,17 +121,17 @@
                                     <!-- Contact details & Map -->
                                     <div class="col-lg-4 pt40 o_colored_level">
                                         <h2>Contact details</h2>
-                                        <p>Airproof2 Ltd<br/>
+                                        <p>Airproof Ltd<br/>
                                         Rue du Laid Burniat, 5<br/>
                                         1348 Ottignies-Louvain-la-Neuve
                                         </p>
                                         <p class="mb-0">
-                                            <img src="/web/image/website_airproff2.img_phone_black" alt="Phone number" class="me-2 img img-fluid"/>
+                                            <img src="/web/image/website_airproof2.img_phone_black" alt="Phone number" class="me-2 img img-fluid"/>
                                             <a href="tel:+3222903490​" class="o_force_ltr">+32 2 290 34 90​</a>
                                         </p>
                                         <p>
                                             <img src="/web/image/website_airproof2.img_envelop_black" alt="Contact email" class="me-2 img img-fluid o_we_force_no_transition"/>
-                                            <a href="mailto:contact@airproof2.com" rel="nofollow noopener" target="_blank">contact@airproof2.com</a>
+                                            <a href="mailto:contact@airproof.com" rel="nofollow noopener" target="_blank">contact@airproof.com</a>
                                         </p>
                                         <section class="s_map pb256 pt112 mt-5" data-map-type="m" data-map-zoom="18" data-snippet="s_map" data-map-address="Rue du Laid Burniat 5, 1348 Ottignies-Louvain-la-Neuve" data-name="Map">
                                             <div class="map_container o_not_editable">

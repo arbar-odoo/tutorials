@@ -20,6 +20,7 @@
         'data/shapes.xml',
         'data/pages/home.xml',
         'data/pages/contact.xml',
+        'views/new_page_template_templates.xml',
     ],
     'assets': {
         'web._assets_primary_variables': [
@@ -34,6 +35,9 @@
             'website_airproof2/static/src/scss/snippets/carousel.scss',
             'website_airproof2/static/src/scss/snippets/products.scss',
             'website_airproof2/static/src/scss/components/mouse_follower.scss',
+            'website_airproof2/static/src/scss/pages/shop.scss',
+            'website_airproof2/static/src/scss/pages/product_page.scss',
+            'website_airproof2/static/src/scss/components/product_card.scss',
             'website_airproof2/static/src/snippets/s_airproof2_carousel/000.scss',
             'website_airproof2/static/src/js/mouse_follower.js',
         ],

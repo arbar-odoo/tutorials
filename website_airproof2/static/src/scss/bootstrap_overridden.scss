@@ -27,3 +27,8 @@ $btn-border-radius-lg: 0px 10px 10px 10px !default;
 
 $headings-font-weight: 700 !default;
 $border-radius: 20px !default;
+// Filter checkboxes
+$form-check-input-checked-color: o-color('o-color-5') !default;
+
+// Breadcrumb arrow
+$breadcrumb-divider: quote("\203A") !default;

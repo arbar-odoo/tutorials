@@ -1,0 +1,79 @@
+.o_wsale_product_page {
+    // Breadcrumb above the title
+    .o_wsale_breadcrumb {
+        font-size: $small-font-size;
+        margin-bottom: map-get($spacers, 3) !important;
+
+        a {
+            color: o-color('o-color-5');
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    // Image thumbnails
+    #o-carousel-product .carousel-indicators li {
+        border: 2px solid transparent;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 0 .75rem rgba(0, 0, 0, .1);
+
+        &.active {
+            border-color: o-color('o-color-5');
+        }
+    }
+
+    // Accordion
+    #product_accordion .accordion-button {
+        color: o-color('o-color-5');
+        background-color: transparent;
+        box-shadow: none;
+
+        &:not(.collapsed) {
+            color: o-color('o-color-5');
+            background-color: transparent;
+        }
+    }
+}
+
+// Buttons (moved inside .o_wsale_product_page if you want it scoped to product pages)
+.o_wsale_product_page #o_wsale_cta_wrapper .btn {
+    border-radius: 8px !important;
+    color: o-color('o-color-4');
+    background-color: o-color('o-color-5');
+    border-color: o-color('o-color-5');
+
+    &:hover,
+    &:focus {
+        color: o-color('o-color-4');
+        background-color: o-color('o-color-5');
+        border-color: o-color('o-color-5');
+    }
+}
+// Alternative products
+#wrapwrap #oe_structure_website_sale_recommended_products {
+    > section {
+        background-color: #E8E8E8 !important;
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+
+    .s_dynamic_snippet_title {
+        justify-content: center !important;
+        text-align: center;
+    }
+
+    .s_dynamic_snippet_arrows {
+        position: static;
+        transform: none;
+        justify-content: flex-end;
+    }
+
+    .o_carousel_product_card {
+        background-color: white;
+        border: 0;
+    }
+}

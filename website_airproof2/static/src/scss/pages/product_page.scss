@@ -1,0 +1,118 @@
+.o_wsale_product_page {
+    // Breadcrumb above the title
+    .o_wsale_breadcrumb {
+        font-size: $small-font-size;
+        margin-bottom: map-get($spacers, 3) !important;
+
+        a {
+            color: o-color('o-color-5');
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    // Image thumbnails
+    #o-carousel-product .carousel-indicators li {
+        border: 2px solid transparent;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 0 .75rem rgba(0, 0, 0, .1);
+
+        &.active {
+            border-color: o-color('o-color-5');
+        }
+    }
+
+    // Accordion
+    #product_accordion .accordion-button {
+        color: o-color('o-color-5');
+        background-color: transparent;
+        box-shadow: none;
+
+        &:not(.collapsed) {
+            color: o-color('o-color-5');
+            background-color: transparent;
+        }
+    }
+}
+
+// Buttons (moved inside .o_wsale_product_page if you want it scoped to product pages)
+.o_wsale_product_page #o_wsale_cta_wrapper .btn {
+    border-radius: 8px !important;
+    color: o-color('o-color-4');
+    background-color: o-color('o-color-5');
+    border-color: o-color('o-color-5');
+
+    &:hover,
+    &:focus {
+        color: o-color('o-color-4');
+        background-color: o-color('o-color-5');
+        border-color: o-color('o-color-5');
+    }
+}
+// Alternative products
+#wrapwrap #oe_structure_website_sale_recommended_products {
+    > section {
+        background-color: #E8E8E8 !important;
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+
+    .s_dynamic_snippet_title {
+        justify-content: center !important;
+        text-align: center;
+    }
+
+    .s_dynamic_snippet_arrows {
+        position: static;
+        transform: none;
+        justify-content: flex-end;
+    }
+
+    .o_carousel_product_card {
+        background-color: white;
+        border: 0;
+    }
+}
+
+// "Six reasons" picture: two stacked tubes
+.x_double_tube {
+    width: 100%;
+    aspect-ratio: 406 / 264;
+    object-fit: cover;
+    object-position: 80% 50%;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 406 264' preserveAspectRatio='none'%3E%3Crect width='406' height='133' rx='66'/%3E%3Crect y='131' width='406' height='133' rx='66'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+// Product buttons colours
+#wrapwrap #o_wsale_cta_wrapper {
+    button[name="add_to_cart"] {
+        background-color: o-color('o-color-1') !important;
+        border-color: o-color('o-color-1') !important;
+        color: o-color('o-color-5') !important;
+    }
+
+    .o_add_wishlist_dyn {
+        background-color: transparent !important;
+        border-color: transparent !important;
+        color: o-color('o-color-5') !important;
+        text-decoration: none;
+        margin-left: map-get($spacers, 2);
+    }
+}
+
+// Centred thumbnails
+#wrapwrap #o-carousel-product .o_carousel_product_indicators {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    .carousel-indicators {
+        justify-content: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}

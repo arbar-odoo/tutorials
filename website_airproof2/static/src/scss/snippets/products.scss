@@ -32,3 +32,11 @@
         }
     }
 }
+
+// Arrows position: above the cards, on the right
+#wrapwrap .s_product_product_airproof2 .s_dynamic_snippet_arrows {
+    position: static;
+    transform: none;
+    justify-content: flex-end;
+    margin-bottom: map-get($spacers, 3);
+}

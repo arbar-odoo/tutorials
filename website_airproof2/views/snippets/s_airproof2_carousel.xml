@@ -12,12 +12,12 @@
                         <div class="container">
                             <div class="row">
                                 <div class="col-lg-6 pt64 position-relative">
-                                    <div class="position-relative d-inline-block"><h1 class="x_carousel_title display-1 fw-bold">One step<br/>beyond<br/>the horizon</h1><img src="/web/image/website_airproof2.img_sticker" alt="" class="img-fluid position-absolute x_sticker" style="top: -3rem; left: 78%; right: auto; max-width: none;"/></div>
-                                    <p class="lead fw-bold">We create custom waterproof drones<br/>for professional pilots.</p>
-                                    <a href="/shop" class="btn btn-secondary btn-lg">Discover our drones <img src="/web/image/website_airproof2.img_arrow" alt="" class="ms-2"/></a>
+                                    <div class="position-relative d-inline-block"><h1 class="o_animate o_anim_fade_in o_anim_from_bottom x_carousel_title display-1 fw-bold">One step<br/>beyond<br/>the horizon</h1><img src="/web/image/website_airproof2.img_sticker" alt="" class="o_animate o_anim_rotate_in img-fluid position-absolute x_sticker" style="animation-delay: 0.8s; --wanim-intensity: 30; top: -3rem; left: 78%; right: auto; max-width: none;"/></div>
+                                    <p style="animation-delay: 0.2s;" class="o_animate o_anim_fade_in o_anim_from_bottom lead fw-bold">We create custom waterproof drones<br/>for professional pilots.</p>
+                                    <a href="/shop" style="animation-delay: 0.4s;" class="o_animate o_anim_fade_in o_anim_from_bottom btn btn-secondary btn-lg">Discover our drones <img src="/web/image/website_airproof2.img_arrow" alt="" class="ms-2"/></a>
                                 </div>
                                 <div class="col-lg-6 position-relative">
-                                    <img src="/web/image/website_airproof2.img_drone" class="img-fluid" alt="Drone"/>
+                                    <img src="/web/image/website_airproof2.img_drone" class="o_animate o_anim_zoom_out img-fluid" alt="Drone"/>
                                     <div class="x_bubble row justify-content-center justify-content-lg-end position-static position-lg-absolute" style="left: 0; right: 0; bottom: 5%; margin: 0;">
                                         <div class="col-5 offset-lg-7 x_bubble_item x_bubble1 o_cc o_cc1 mb-3 py-4 px-4">
                                             <p class="fw-bold m-0">Best drone of the year</p>
