@@ -1,0 +1,26 @@
+#wrapwrap {
+    // Arrows of the rounded and boxed sliders
+    .s_carousel_rounded,
+    .s_carousel_boxed {
+        .carousel-control-prev > span,
+        .carousel-control-next > span {
+            display: none;
+        }
+
+        .carousel-control-prev::after,
+        .carousel-control-next::after {
+            content: '';
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+        }
+
+        .carousel-control-prev::after {
+            background: o-color('o-color-1') url('/website_airproof2/static/src/img/content/icons/arrow-left.svg') no-repeat center;
+        }
+
+        .carousel-control-next::after {
+            background: o-color('o-color-1') url('/website_airproof2/static/src/img/content/icons/arrow-right.svg') no-repeat center;
+        }
+    }
+}

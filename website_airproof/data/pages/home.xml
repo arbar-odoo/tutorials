@@ -175,7 +175,7 @@
                             </div>
                         </section>
                         <!-- Latest products section -->
-                        <section data-snippet="s_dynamic_snippet_products" class="s_dynamic_snippet_products s_dynamic s_dynamic_empty pt32 pb32 o_colored_level s_product_product_airproof o_dynamic_snippet_empty o_cc o_cc5" data-custom-template-data="{}" data-name="Produits" data-product-category-id="all" data-show-variants="" data-number-of-records="16" data-filter-id="3" data-carousel-interval="5000" data-template-key="website_airproof.dynamic_filter_template_product_product_airproof" style="background-image: linear-gradient(0deg, rgb(41, 128, 187) 0%, rgb(11, 142, 230) 100%) !important;">
+                        <section class="s_dynamic_snippet_products s_dynamic s_product_product_airproof2 o_cc o_cc5 pt48 pb48"data-snippet="s_dynamic_snippet_products" data-name="Products"data-product-category-id="all" data-number-of-records="16" data-number-of-elements="4" data-number-of-elements-sm="1" data-carousel-interval="5000"data-template-key="website_airproof2.dynamic_filter_template_product_product_airproof2"t-att-data-filter-id="request.env.ref('website_sale.dynamic_filter_newest_arrivals').id"style="background-image: linear-gradient(0deg, rgb(41, 128, 187) 0%, rgb(11, 142, 230) 100%) !important; --o-wsale-products-grid-gap: 16px;">
                             <div class="container">
                                 <div class="row s_nb_column_fixed">
                                     <section class="s_dynamic_snippet_title oe_unremovable oe_unmovable d-flex flex-column flex-md-row mb-5 mb-lg-1 pb-5 pb-md-4 o_colored_level justify-content-between">

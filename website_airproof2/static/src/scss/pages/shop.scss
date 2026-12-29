@@ -1,0 +1,30 @@
+// Shop category sidebar (#o_wsale_categories)
+.wsale_products_categories_list,
+#o_wsale_categories {
+    a,
+    .nav-link,
+    .accordion-button {
+        color: o-color('o-color-5');
+
+        &:hover,
+        &:focus,
+        &.active,
+        &[aria-expanded="true"] {
+            color: o-color('o-color-5');
+            text-decoration: underline;
+        }
+    }
+
+    // Only if an active/selected category gets a green background pill
+    .active > a,
+    a.active {
+        color: o-color('o-color-4');
+        background-color: o-color('o-color-5');
+    }
+}
+
+// "Sort by" button
+.o_wsale_products_page .o_sortby_dropdown > a:hover {
+    background-color: o-color('o-color-5');
+    color: o-color('o-color-4');
+}

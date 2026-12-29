@@ -1,0 +1,17 @@
+#wrapwrap {
+    // Green underline on active nav items
+    .navbar-light .navbar-nav .show > .nav-link,
+    .navbar-light .navbar-nav .nav-link.active {
+        border-bottom: 2px solid o-color('o-color-1');
+    }
+
+    // Arrow of the dropdown items
+    #top_menu_collapse .dropdown-toggle::after {
+        content: '';
+        width: 10px;
+        height: 10px;
+        border: none;
+        vertical-align: middle;
+        background: url('/website_airproof2/static/src/img/content/icons/angle-down-solid.svg') no-repeat center / contain;
+    }
+}

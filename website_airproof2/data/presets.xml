@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Header: disable Call-to-action -->
+    <record id="website.header_call_to_action" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Shop page: disable wishlist button -->
+    <record id="website_sale.add_to_wishlist" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Product page: enable wishlist button -->
+    <record id="website_sale.product_add_to_wishlist" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+
+    <!-- Shop page: categories on the left only -->
+    <record id="website_sale.products_categories" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+    <record id="website_sale.products_categories_top" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website.template_header_default" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website.footer_custom" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Shop page: attribute filters on the left -->
+    <record id="website_sale.products_attributes" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+    <!-- Shop page: collapsible categories -->
+    <record id="website_sale.option_collapse_products_categories" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+
+    <!-- Shop page: no search bar -->
+    <record id="website_sale.search" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Product page: no quantity selector -->
+    <record id="website_sale.product_quantity" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <!-- Product page: accordion -->
+    <record id="website_sale.accordion_specs_item" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+    <record id="website_sale.accordion_more_information" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+    <record id="website_sale.product_add_to_compare" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website_sale.add_to_compare" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website_sale.product_tags" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website_sale.carousel_product_indicators_left" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website_sale.carousel_product_indicators_bottom" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+    <record id="website_sale.cta_separator" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website.header_language_selector" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

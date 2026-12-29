@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Key benefits block with our own title -->
+    <template id="s_airproof2_key_benefits_h2" inherit_id="website.s_key_benefits" primary="True">
+        <xpath expr="//h2" position="replace">
+            <h2 class="display-3-fs">Discover our service</h2>
+        </xpath>
+    </template>
+
+    <!-- The Services page -->
+    <template id="new_page_template_sections_airproof2_services" name="Airproof - Services page">
+        <div id="wrap">
+            <t t-snippet-call="website.s_parallax"/>
+            <t t-snippet-call="website_airproof2.s_airproof2_key_benefits_h2"/>
+            <t t-snippet-call="website.s_call_to_action"/>
+            <t t-snippet-call="website_airproof2.s_airproof2_carousel"/>
+        </div>
+    </template>
+
+    <!-- "Airproof" category in the new page window -->
+    <template id="new_page_template_groups" inherit_id="website.new_page_template_groups" name="Airproof - Page template group">
+        <xpath expr="//div[@id='custom']" position="before">
+            <div id="airproof2">Airproof</div>
+        </xpath>
+    </template>
+</odoo>

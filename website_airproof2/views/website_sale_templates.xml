@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Custom cart icon -->
+    <template id="header_cart_link" inherit_id="website_sale.header_cart_link" name="Airproof2 Cart Icon">
+        <xpath expr="//i" position="replace">
+            <img t-if="_icon" src="/web/image/website_airproof2.img_shopping" alt="Cart"/>
+        </xpath>
+    </template>
+
+    <!-- Shop page: banner and breadcrumb -->
+    <template id="airproof2_shop" inherit_id="website_sale.products" name="Airproof2 Shop">
+        <xpath expr="//div[@id='oe_structure_website_sale_products_1']" position="inside">
+            <section class="s_title oe_img_bg o_bg_img_center pt88 pb88" data-snippet="s_title" data-name="Title"
+                     style="background-image: url('/web/image/website_airproof2.img_topview');">
+                <div class="o_we_bg_filter bg-black-50"/>
+                <div class="container text-center">
+                    <h2 class="text-white">Discover our amazing products</h2>
+                </div>
+            </section>
+        </xpath>
+        <!-- Move the breadcrumb next to "Sort by" -->
+        <xpath expr="//div[contains(@t-attf-class, 'o_wsale_products_header_dropdown_wrap')]" position="before">
+            <xpath expr="//t[@t-call='website_sale.products_breadcrumb']" position="move"/>
+        </xpath>
+        <xpath expr="//div[contains(@t-attf-class, 'o_wsale_products_header_dropdown_wrap')]" position="attributes">
+            <attribute name="t-attf-class" add="ms-auto" separator=" "/>
+        </xpath>
+        <xpath expr="//t[@t-call='website_sale.products_breadcrumb']" position="attributes">
+            <attribute name="_classes.f">p-0 mb-0 small align-self-center</attribute>
+        </xpath>
+    </template>
+
+    <!-- "Sort by" button -->
+    <template id="airproof2_sort" inherit_id="website_sale.sort" name="Airproof2 Sort By">
+        <xpath expr="//a[@data-bs-toggle='dropdown']" position="attributes">
+            <attribute name="t-attf-class" add="border rounded px-3 py-1" separator=" "/>
+        </xpath>
+    </template>
+
+    <!-- "Discover more" on the product cards -->
+    <template id="airproof2_products_item" inherit_id="website_sale.products_item" name="Airproof2 Product Card">
+        <xpath expr="//div[hasclass('o_wsale_product_information')]" position="inside">
+            <span class="small pt-3 pb-1">Discover more
+                <img src="/web/image/website_airproof2.img_arrow_small" alt="" class="ms-2"/>
+            </span>
+        </xpath>
+    </template>
+
+    <!-- Product page -->
+    <template id="airproof2_product" inherit_id="website_sale.product" name="Airproof2 Product Page" priority="30">
+        <!-- Breadcrumb above the product title -->
+        <xpath expr="//article[@t-if='is_add_to_cart_possible']" position="before">
+            <xpath expr="//ol[hasclass('o_wsale_breadcrumb')]" position="move"/>
+        </xpath>
+        <!-- Specifications are now in the accordion -->
+        <xpath expr="//section[@id='product_full_spec']" position="replace"/>
+        <!-- Drop zone below the product details, on all products -->
+        <xpath expr="//section[@id='product_detail']" position="after">
+            <div class="oe_structure" id="oe_structure_airproof2_product">
+                <section class="s_text_image pt64 pb64" data-snippet="s_image_text" data-name="Image - Text"
+                         style="background-color: #EFFDE2 !important;"
+                         data-oe-shape-data="{'shape': 'illustration/airproof/waves', 'colors': {'c1': '#CEF8A1'}, 'flip': ['x']}">
+                    <div class="o_we_shape o_illustration_airproof_waves"
+                         style="background-image: url('/html_editor/shape/illustration/airproof/waves.svg?c1=%23CEF8A1&amp;flip=x'); background-position: 100% 100%;"/>
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 pt16 pb16">
+                                <h2>Six reasons to buy the Airproof Mini.</h2>
+                                <p>Airproof Mini is <span class="bg-o-color-1 px-1">more than just a mini drone.</span><br/>The lightweight body supports powerful features, making it a great choice for first-time flyers.</p>
+                                <a href="/shop" class="btn btn-primary">Learn more <img src="/web/image/website_airproof2.img_arrow" alt="" class="ms-2"/></a>
+                            </div>
+                            <div class="col-lg-5 offset-lg-1 pt16 pb16">
+                                <img src="/web/image/website_airproof2.img_drone_robin" alt="Airproof drone" class="img img-fluid x_double_tube"/>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </xpath>
+        <!-- Alternative products: new title, no text, our card -->
+        <xpath expr="//div[@id='oe_structure_website_sale_recommended_products']//h4" position="replace">
+            <h2 class="text-center w-100">You might also like</h2>
+        </xpath>
+        <xpath expr="//div[@id='oe_structure_website_sale_recommended_products']//p[hasclass('lead')]" position="replace"/>
+        <xpath expr="//div[@id='oe_structure_website_sale_recommended_products']/section" position="attributes">
+            <attribute name="data-template-key">website_airproof2.dynamic_filter_template_product_product_airproof2</attribute>
+            <attribute name="class" add="s_product_product_airproof2" remove="s_product_product_borderless_1" separator=" "/>
+        </xpath>
+    </template>
+
+    <!-- "Add to cart" icon and wishlist link -->
+    <template id="airproof2_cta" inherit_id="website_sale.cta_wrapper" name="Airproof2 Product Buttons" priority="30">
+        <xpath expr="//button[@name='add_to_cart']/i" position="replace">
+            <img src="/web/image/website_airproof2.img_shopping" alt="" class="me-2"/> Add to cart
+        </xpath>
+        <xpath expr="//div[@id='product_option_block']/button[@t-att-class]" position="attributes">
+            <attribute name="t-att-class">'o_add_wishlist_dyn btn btn-link text-reset px-0'</attribute>
+        </xpath>
+    </template>
+
+    <!-- airproof2_wishlist_text: always show "Add to wishlist" -->
+    <template id="airproof2_wishlist_text" inherit_id="website_sale.cta_wrapper" name="Airproof2 Wishlist Text" priority="40">
+        <xpath expr="//div[@id='product_option_block']/button/span[@t-att-class]" position="attributes">
+            <attribute name="t-att-class">'d-inline ms-lg-2'</attribute>
+        </xpath>
+    </template>
+
+    <!-- Specifications open by default -->
+    <template id="airproof2_specs_open" inherit_id="website_sale.product_accordion" name="Airproof2 Open Specifications" priority="40">
+        <xpath expr="//div[contains(@t-attf-id, 'category_accordion_')]" position="attributes">
+            <attribute name="class" add="show" separator=" "/>
+        </xpath>
+        <xpath expr="//button[contains(@t-attf-data-bs-target, 'category_accordion_')]" position="attributes">
+            <attribute name="class" remove="collapsed" separator=" "/>
+            <attribute name="aria-expanded">true</attribute>
+        </xpath>
+    </template>
+</odoo>

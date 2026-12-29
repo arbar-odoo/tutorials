@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="logo" model="ir.attachment">
+        <field name="name">logo</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/branding/airproof-logo.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_drone_robin" model="ir.attachment">
+        <field name="name">img_drone_robin</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/drone-robin.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_accessories" model="ir.attachment">
+        <field name="name">img_accessories</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/accessories.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_school" model="ir.attachment">
+        <field name="name">img_school</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/school.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_arrow_white" model="ir.attachment">
+        <field name="name">img_arrow_white</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/arrow-white.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_glasses" model="ir.attachment">
+        <field name="name">img_glasses</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/glasses.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_4k" model="ir.attachment">
+        <field name="name">img_4k</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/4k.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_hand_drone" model="ir.attachment">
+        <field name="name">img_hand_drone</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/hand-drone.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_control" model="ir.attachment">
+        <field name="name">img_control</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/control.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_mini" model="ir.attachment">
+        <field name="name">img_mini</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/airproof-mini.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_pro" model="ir.attachment">
+        <field name="name">img_pro</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/airproof-pro.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_robin" model="ir.attachment">
+        <field name="name">img_robin</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/airproof-robin.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_falcon" model="ir.attachment">
+        <field name="name">img_falcon</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/airproof-falcon.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_eagle" model="ir.attachment">
+        <field name="name">img_eagle</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/airproof-eagle.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+        <record id="img_topview" model="ir.attachment">
+        <field name="name">img_topview</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/topview.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_check" model="ir.attachment">
+        <field name="name">img_check</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/check.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_phone_black" model="ir.attachment">
+        <field name="name">img_phone_black</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/phone-black.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_envelop_black" model="ir.attachment">
+        <field name="name">img_envelop_black</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/envelop-black.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_shopping" model="ir.attachment">
+        <field name="name">img_shopping</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/shopping.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_phone" model="ir.attachment">
+        <field name="name">img_phone</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/phone.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_envelop" model="ir.attachment">
+        <field name="name">img_envelop</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/envelop.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_sticker" model="ir.attachment">
+        <field name="name">img_sticker</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/snippets/s_airproof_caroussel/sticker.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_drone" model="ir.attachment">
+        <field name="name">img_drone</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/snippets/s_airproof_caroussel/drone.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_arrow" model="ir.attachment">
+        <field name="name">img_arrow</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/arrow.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_arrow_small" model="ir.attachment">
+        <field name="name">img_arrow_small</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/icons/arrow-small.svg"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+    <record id="img_drone_flying" model="ir.attachment">
+        <field name="name">img_drone_flying</field>
+        <field name="raw" type="bytes" file="website_airproof2/static/src/img/content/drone-flying.webp"/>
+        <field name="res_model">ir.ui.view</field>
+        <field name="public" eval="True"/>
+    </record>
+</odoo>

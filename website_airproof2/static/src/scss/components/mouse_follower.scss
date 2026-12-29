@@ -1,0 +1,7 @@
+#wrapwrap .x_mouse_follower {
+    width: 72px;
+    height: 72px;
+    filter: blur(5px);
+    z-index: 1000;
+    transition: top .4s ease-out, left .4s ease-out;
+}

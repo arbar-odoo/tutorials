@@ -1,0 +1,42 @@
+#wrapwrap .s_product_product_airproof2 {
+    .o_carousel_product_card {
+        transition: all .2s ease-in-out;
+
+        &:hover {
+            transform: translate(-10px, -10px);
+            background-color: #F0FDE3;
+
+            .card-img-top { mix-blend-mode: multiply; }
+        }
+    }
+
+    .s_dynamic_snippet_arrows {
+        order: 1;
+        justify-content: flex-end;
+        margin-bottom: 1rem;
+
+        .o_carousel_arrow_wrap { flex: 0 0 auto; }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: auto;
+            opacity: 1;
+        }
+
+        .o_carousel_arrow {
+            background-color: white;
+            color: black;
+            border-radius: 10px;
+
+            &:hover { background-color: o-color('o-color-1'); }
+        }
+    }
+}
+
+// Arrows position: above the cards, on the right
+#wrapwrap .s_product_product_airproof2 .s_dynamic_snippet_arrows {
+    position: static;
+    transform: none;
+    justify-content: flex-end;
+    margin-bottom: map-get($spacers, 3);
+}

@@ -1,0 +1,52 @@
+// Website values
+$o-website-values-palettes: (
+    (
+        'color-palettes-name': 'airproof2',
+        'btn-secondary-outline': true,
+
+        // Fonts
+        'headings-font': 'Space Grotesk',
+        'font': 'Lato',
+        'navbar-font': 'Lato',
+        'buttons-font': 'Lato',
+
+        // Header and footer
+        'header-template': 'airproof2',
+        'header-font-size': 0.875rem,
+    ),
+);
+
+// Fonts
+$o-theme-font-configs: (
+    'Space Grotesk': (
+        'family': ('Space Grotesk', sans-serif),
+        'url': 'Space+Grotesk:400,500,700',
+    ),
+    'Lato': (
+        'family': ('Lato', sans-serif),
+    ),
+);
+
+// Colors
+$o-color-palettes: map-merge($o-color-palettes, (
+    'airproof2': (
+        'o-color-1': #CEF8A1,
+        'o-color-2': #0B8EE6,
+        'o-color-3': #BBE1FA,
+        'o-color-4': #FFFFFF,
+        'o-color-5': #000000,
+        'o-cc1-btn-secondary': 'o-color-5',
+        'o-cc2-h2': 'o-color-4',
+        'o-cc2-btn-primary': 'o-color-4',
+        'o-cc3-btn-primary': 'o-color-5',
+    ),
+));
+
+$o-selected-color-palettes-names: append($o-selected-color-palettes-names, 'airproof2');
+
+// Background shapes
+$o-bg-shapes: map-merge($o-bg-shapes, (
+    'illustration': map-merge(map-get($o-bg-shapes, 'illustration') or (), (
+        'airproof/waves': ('position': left bottom, 'size': 100% auto, 'colors': (1), 'repeat-y': false),
+    )),
+));

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_property_offers" inherit_id="estate.report_property_offers">
+        <xpath expr="//div[@id='property_offers']" position="after">
+            <p t-if="property.state == 'sold'">
+                <strong>An invoice has been created for this sale.</strong>
+            </p>
+        </xpath>
+    </template>
+</odoo>
